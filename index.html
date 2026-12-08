@@ -7946,7 +7946,8 @@ google_raw   149,940 rows x 16 columns
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="Dataset-1---OWID:-cases,-deaths,-vaccinations">Dataset 1 - OWID: cases, deaths, vaccinations<a class="anchor-link" href="#Dataset-1---OWID:-cases,-deaths,-vaccinations">¶</a></h4><ul>
+<h4 id="Dataset-1---OWID:-cases,-deaths,-vaccinations">Dataset 1 - OWID: cases, deaths, vaccinations<a class="anchor-link" href="#Dataset-1---OWID:-cases,-deaths,-vaccinations">¶</a></h4><details>
+<ul>
 <li>Keep real countries only. Groups like <code>World</code> or <code>High-income countries</code> have no continent.
 Keep countries with more than 1 million people (so tiny places don't create extreme values).</li>
 <li>Keep the columns we use. Drop OWID's copy of <code>stringency_index</code> on purpose: we take the index
@@ -7959,7 +7960,7 @@ and Turkmenistan.) Nothing is blanked for our four countries before 2023.</li>
 <li><code>owid</code> is our four countries, Jan 2020 to Dec 2022. We don't fill gaps here: vaccination numbers are
 only filled forward in <code>daily</code>.</li>
 </ul>
-</div>
+</details></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
@@ -8034,7 +8035,7 @@ owid:       4,384 rows
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[4]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-e1244f69-a012-471f-a63e-f5422aed105f">
+<div class="colab-df-container" id="df-d83e09ec-ff76-4572-9089-9da6ad25dd8c">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -8203,7 +8204,7 @@ owid:       4,384 rows
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-e1244f69-a012-471f-a63e-f5422aed105f')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-d83e09ec-ff76-4572-9089-9da6ad25dd8c')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -8250,12 +8251,12 @@ owid:       4,384 rows
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-e1244f69-a012-471f-a63e-f5422aed105f button.colab-df-convert');
+        document.querySelector('#df-d83e09ec-ff76-4572-9089-9da6ad25dd8c button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-e1244f69-a012-471f-a63e-f5422aed105f');
+        const element = document.querySelector('#df-d83e09ec-ff76-4572-9089-9da6ad25dd8c');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -8286,7 +8287,8 @@ owid:       4,384 rows
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="Dataset-2---Oxford-(OxCGRT):-the-rules">Dataset 2 - Oxford (OxCGRT): the rules<a class="anchor-link" href="#Dataset-2---Oxford-(OxCGRT):-the-rules">¶</a></h4><ul>
+<h4 id="Dataset-2---Oxford-(OxCGRT):-the-rules">Dataset 2 - Oxford (OxCGRT): the rules<a class="anchor-link" href="#Dataset-2---Oxford-(OxCGRT):-the-rules">¶</a></h4><details>
+<ul>
 <li>Filtered to our four countries and the date window 2020-01-01 to 2022-12-31</li>
 <li>Renamed columns to shorter, consistent names (e.g. C6M_Stay_at_home_requirements → stay_at_home)</li>
 <li><strong>Flags</strong> (<code>_flag</code> columns): <code>1</code> means the rule applied to the whole country, <code>0</code> means only some
@@ -8298,7 +8300,7 @@ means most people were vaccinated, so the rule shown is the one for vaccinated p
 <li>Used the _Average index variants (vaccinated/unvaccinated weighted average) for stringency_index and containment_health_index</li>
 <li>Dropped redundant columns, keeping one row per country per day</li>
 </ul>
-</div>
+</details></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
@@ -8368,7 +8370,7 @@ means most people were vaccinated, so the rule shown is the one for vaccinated p
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-e69a1600-af91-4129-a9d6-8709a273e287">
+<div class="colab-df-container" id="df-546a93a4-5fff-4982-a436-6d197c23fa5d">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -8537,7 +8539,7 @@ means most people were vaccinated, so the rule shown is the one for vaccinated p
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-e69a1600-af91-4129-a9d6-8709a273e287')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-546a93a4-5fff-4982-a436-6d197c23fa5d')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -8584,12 +8586,12 @@ means most people were vaccinated, so the rule shown is the one for vaccinated p
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-e69a1600-af91-4129-a9d6-8709a273e287 button.colab-df-convert');
+        document.querySelector('#df-546a93a4-5fff-4982-a436-6d197c23fa5d button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-e69a1600-af91-4129-a9d6-8709a273e287');
+        const element = document.querySelector('#df-546a93a4-5fff-4982-a436-6d197c23fa5d');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -8620,7 +8622,8 @@ means most people were vaccinated, so the rule shown is the one for vaccinated p
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="Dataset-3---Google-mobility:-visits-compared-with-each-place's-own-normal">Dataset 3 - Google mobility: visits compared with each place's own normal<a class="anchor-link" href="#Dataset-3---Google-mobility:-visits-compared-with-each-place's-own-normal">¶</a></h4><ul>
+<h4 id="Dataset-3---Google-mobility:-visits-compared-with-each-place's-own-normal">Dataset 3 - Google mobility: visits compared with each place's own normal<a class="anchor-link" href="#Dataset-3---Google-mobility:-visits-compared-with-each-place's-own-normal">¶</a></h4><details>
+<ul>
 <li>Shorten the six column names (<code>retail_and_recreation_percent_change_from_baseline</code> becomes <code>retail</code>).</li>
 <li><code>google</code> is the whole-country row (no state or province name). <code>google_regions</code> is the states and
 provinces, with plain names (no accents, no "Province") and their ISO code, which is the safer key.</li>
@@ -8630,7 +8633,7 @@ those days back as blank rows. That way every place has every day, and 7-day ave
 <p>Google's own warnings still apply: compare each place only with itself, never one country's level
 with another's. The baseline (Jan 3 - Feb 6, 2020) includes Lunar New Year in Vietnam and South Korea,
 and holidays look like lockdowns.</p>
-</div>
+</details></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
@@ -8698,7 +8701,7 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-32ea7e2d-e401-4015-b0f4-d40adea52b89">
+<div class="colab-df-container" id="df-c4d0f27a-b59c-4334-8b3c-918c3b070c8c">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -8794,7 +8797,7 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-32ea7e2d-e401-4015-b0f4-d40adea52b89')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-c4d0f27a-b59c-4334-8b3c-918c3b070c8c')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -8841,12 +8844,12 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-32ea7e2d-e401-4015-b0f4-d40adea52b89 button.colab-df-convert');
+        document.querySelector('#df-c4d0f27a-b59c-4334-8b3c-918c3b070c8c button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-32ea7e2d-e401-4015-b0f4-d40adea52b89');
+        const element = document.querySelector('#df-c4d0f27a-b59c-4334-8b3c-918c3b070c8c');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -8877,7 +8880,8 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="Dataset-4---YouGov-Data:-Survey-data-to-capture-people's-sentiments,-compliance,-and-responses">Dataset 4 - YouGov Data: Survey data to capture people's sentiments, compliance, and responses<a class="anchor-link" href="#Dataset-4---YouGov-Data:-Survey-data-to-capture-people's-sentiments,-compliance,-and-responses">¶</a></h4><p>The description of the columns can be found here: <a href="https://github.com/YouGov-Data/covid-19-tracker/blob/master/codebook.xlsx">https://github.com/YouGov-Data/covid-19-tracker/blob/master/codebook.xlsx</a></p>
+<h4 id="Dataset-4---YouGov-Data:-Survey-data-to-capture-people's-sentiments,-compliance,-and-responses">Dataset 4 - YouGov Data: Survey data to capture people's sentiments, compliance, and responses<a class="anchor-link" href="#Dataset-4---YouGov-Data:-Survey-data-to-capture-people's-sentiments,-compliance,-and-responses">¶</a></h4><details>
+<p>The description of the columns can be found here: <a href="https://github.com/YouGov-Data/covid-19-tracker/blob/master/codebook.xlsx">https://github.com/YouGov-Data/covid-19-tracker/blob/master/codebook.xlsx</a></p>
 <ul>
 <li>Loaded four country CSVs (India, South Korea, US, Vietnam) from the YouGov COVID-19 tracker; found columns common across all four</li>
 <li>Filtered to the 34 columns of interest (survey date, demographics, behavior, compliance, mental health, survey weight)</li>
@@ -8887,7 +8891,7 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 <li>Mapped PHQ-4 items (0–3 each) to numeric scores; derived depression_score, anxiety_score, phq4_score, and binary flags for clinically meaningful thresholds (≥3 for subscales, ≥6 for moderate-severe total)</li>
 <li>Flattened to one row per country per day by computing weighted means across all metrics using survey_weight, with survey_n recording the number of responses per day</li>
 </ul>
-</div>
+</details></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
@@ -9026,7 +9030,7 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-3932eb3a-f325-4aa7-9e02-7bbdfa8f867a">
+<div class="colab-df-container" id="df-15a57a16-f1f2-4f4b-9f4b-a433fda5c063">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -9195,7 +9199,7 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-3932eb3a-f325-4aa7-9e02-7bbdfa8f867a')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-15a57a16-f1f2-4f4b-9f4b-a433fda5c063')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -9242,12 +9246,12 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-3932eb3a-f325-4aa7-9e02-7bbdfa8f867a button.colab-df-convert');
+        document.querySelector('#df-15a57a16-f1f2-4f4b-9f4b-a433fda5c063 button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-3932eb3a-f325-4aa7-9e02-7bbdfa8f867a');
+        const element = document.querySelector('#df-15a57a16-f1f2-4f4b-9f4b-a433fda5c063');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -9278,17 +9282,16 @@ google_regions: 146,100 rows, {'India': 36, 'United States': 51, 'Vietnam': 63} 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Merging-Data">Merging Data<a class="anchor-link" href="#Merging-Data">¶</a></h3><ul>
-<li>One row per country per day, Feb 15, 2020 to Oct 15, 2022 (the days all four sources cover), with the
-columns we use most. The join keys are <code>country</code> and <code>date</code>.</li>
-<li>Our joined data runs Feb 15, 2020 – Oct 15, 2022, the dates all three sources cover (with the exception of YouGov, which captures early COVID sentiments). Google’s data stops on Oct 15, 2022, so that’s our limit.</li>
-<li>Vaccination shares are reported irregularly, so in this table only we carry the last report forward,
-but only between two real reports, never past a country's last one. These totals only go up, so the
-last report is a fair stand-in for a short gap. The <code>_reported</code> columns are <code>True</code> on days with a real
-report. Some gaps are long: Vietnam reports first doses about every 2 weeks from July 2022. So don't read day-to-day changes in these columns; use weeks or
-months.</li>
+<h3 id="Merging-Data">Merging Data<a class="anchor-link" href="#Merging-Data">¶</a></h3><details>
+<ul>
+<li><p>One row per country per day, Feb 15, 2020 to Oct 15, 2022 (the days all four sources cover), with the columns we use most. The join keys are <code>country</code> and <code>date</code>.</p>
+</li>
+<li><p>Our joined data runs Feb 15, 2020 – Oct 15, 2022, the dates all three sources cover (with the exception of YouGov, which captures early COVID sentiments). Google’s data stops on Oct 15, 2022, so that’s our limit.</p>
+</li>
+<li><p>Vaccination shares are reported irregularly, so in this table only we carry the last report forward, but only between two real reports, never past a country's last one. These totals only go up, so the last report is a fair stand-in for a short gap. The <code>_reported</code> columns are <code>True</code> on days with a real report. Some gaps are long: Vietnam reports first doses about every 2 weeks from July 2022. So don't read day-to-day changes in these columns; use weeks or months.</p>
+</li>
 </ul>
-</div>
+</details></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
@@ -9350,7 +9353,7 @@ months.</li>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-2a230be0-9d97-4c08-9130-75792a98c965">
+<div class="colab-df-container" id="df-1f99102e-93f5-466e-842d-a96cdf3b5792">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -9519,7 +9522,7 @@ months.</li>
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-2a230be0-9d97-4c08-9130-75792a98c965')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-1f99102e-93f5-466e-842d-a96cdf3b5792')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -9566,12 +9569,12 @@ months.</li>
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-2a230be0-9d97-4c08-9130-75792a98c965 button.colab-df-convert');
+        document.querySelector('#df-1f99102e-93f5-466e-842d-a96cdf3b5792 button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-2a230be0-9d97-4c08-9130-75792a98c965');
+        const element = document.querySelector('#df-1f99102e-93f5-466e-842d-a96cdf3b5792');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -9629,7 +9632,7 @@ months.</li>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-cbaca615-f3aa-43aa-a504-ecb2ffb840ae">
+<div class="colab-df-container" id="df-b6a961b6-1fda-4a88-969d-d6453dcea9ec">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -9730,7 +9733,7 @@ months.</li>
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-cbaca615-f3aa-43aa-a504-ecb2ffb840ae')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-b6a961b6-1fda-4a88-969d-d6453dcea9ec')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -9777,12 +9780,12 @@ months.</li>
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-cbaca615-f3aa-43aa-a504-ecb2ffb840ae button.colab-df-convert');
+        document.querySelector('#df-b6a961b6-1fda-4a88-969d-d6453dcea9ec button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-cbaca615-f3aa-43aa-a504-ecb2ffb840ae');
+        const element = document.querySelector('#df-b6a961b6-1fda-4a88-969d-d6453dcea9ec');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -9813,12 +9816,16 @@ months.</li>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Creating-Monthly,-weekly-and-yearly-tables-for-vaccination/death-plots">Creating Monthly, weekly and yearly tables for vaccination/death plots<a class="anchor-link" href="#Creating-Monthly,-weekly-and-yearly-tables-for-vaccination/death-plots">¶</a></h3><ul>
-<li><strong>Monthly</strong>: mean stringency, mean daily deaths per million, first-dose share at month end.</li>
-<li><strong>Weekly</strong> : same, by week ending Sunday.</li>
-<li><strong>Yearly</strong> : mean stringency and mean daily deaths per million. We use the <strong>daily average</strong>, not the total, because our data starts on Feb 15, 2020 and ends on Oct 15, 2022, so 2020 and 2022 are shorter years.</li>
+<h3 id="Creating-Monthly,-weekly-and-yearly-tables-for-vaccination/death-plots">Creating Monthly, weekly and yearly tables for vaccination/death plots<a class="anchor-link" href="#Creating-Monthly,-weekly-and-yearly-tables-for-vaccination/death-plots">¶</a></h3><details>
+<ul>
+<li><p><strong>Monthly</strong>: mean stringency, mean daily deaths per million, first-dose share at month end.</p>
+</li>
+<li><p><strong>Weekly</strong> : same, by week ending Sunday.</p>
+</li>
+<li><p><strong>Yearly</strong> : mean stringency and mean daily deaths per million. We use the <strong>daily average</strong>, not the total, because our data starts on Feb 15, 2020 and ends on Oct 15, 2022, so 2020 and 2022 are shorter years.</p>
+</li>
 </ul>
-</div>
+</details></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
@@ -9905,7 +9912,7 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[10]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div class="colab-df-container" id="df-b882b270-d9a8-4f0b-9a08-f02ce2c7186e">
+<div class="colab-df-container" id="df-a8478bee-e9c3-4bef-8f22-41411386c00c">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -9984,7 +9991,7 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 </div>
 <div class="colab-df-buttons">
 <div class="colab-df-container">
-<button class="colab-df-convert" onclick="convertToInteractive('df-b882b270-d9a8-4f0b-9a08-f02ce2c7186e')" style="display:none;" title="Convert this dataframe to an interactive table.">
+<button class="colab-df-convert" onclick="convertToInteractive('df-a8478bee-e9c3-4bef-8f22-41411386c00c')" style="display:none;" title="Convert this dataframe to an interactive table.">
 <svg height="24px" viewbox="0 -960 960 960" xmlns="http://www.w3.org/2000/svg">
 <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"></path>
 </svg>
@@ -10031,12 +10038,12 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
   </style>
 <script>
       const buttonEl =
-        document.querySelector('#df-b882b270-d9a8-4f0b-9a08-f02ce2c7186e button.colab-df-convert');
+        document.querySelector('#df-a8478bee-e9c3-4bef-8f22-41411386c00c button.colab-df-convert');
       buttonEl.style.display =
         google.colab.kernel.accessAllowed ? 'block' : 'none';
 
       async function convertToInteractive(key) {
-        const element = document.querySelector('#df-b882b270-d9a8-4f0b-9a08-f02ce2c7186e');
+        const element = document.querySelector('#df-a8478bee-e9c3-4bef-8f22-41411386c00c');
         const dataTable =
           await google.colab.kernel.invokeFunction('convertToInteractive',
                                                     [key], {});
@@ -10067,8 +10074,20 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="Final-DataFrame:-Daily">Final DataFrame: Daily<a class="anchor-link" href="#Final-DataFrame:-Daily">¶</a></h4><pre><code>                      </code></pre>
-<p>One row per country per day, Feb 15 2020 – Oct 15 2022, covering all four sources. Blanks are intentional, they mean "not collected," not 0. The main sources of missingness are vaccines (data starts with each country's first shots), YouGov (survey only ran Apr 2020– Oct 2021, with rotating questions), Vietnam's workplace mobility (stops Oct 2021), and stay_at_home_flag (blank on days with no rule). Full column-level breakdown and merge logic in the EDA notebooks linked below.</p>
+<h4 id="Final-DataFrame:-Daily">Final DataFrame: Daily<a class="anchor-link" href="#Final-DataFrame:-Daily">¶</a></h4><details>
+<pre><code>                   </code></pre>
+<p>One row per country per day, Feb 15 2020 – Oct 15 2022, covering all four sources. Blanks are intentional, they mean "not collected," not 0. The main sources of missingness are vaccines (data starts with each country's first shots), YouGov (survey only ran Apr 2020– Oct 2021, with rotating questions), Vietnam's workplace mobility (stops Oct 2021), and stay_at_home_flag (blank on days with no rule).</p>
+</details></div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Full column-level breakdown and merge logic in the EDA notebooks linked below.</p>
 <p><a href="https://github.com/rkamatn/COVID_19/blob/main/code/hw8_covid_EDA_group.ipynb">Homework 8 EDA</a></p>
 <p><a href="https://github.com/rkamatn/COVID_19/blob/main/code/covid_code.ipynb">Final EDA &amp; Plots</a></p>
 </div>
@@ -10297,23 +10316,23 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[13]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-3a685ecf2d7e40adabc54df8dce8c72c.vega-embed {
+  #altair-viz-acf0430a2a844d699aced22a4dd52a4f.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-3a685ecf2d7e40adabc54df8dce8c72c.vega-embed details,
-  #altair-viz-3a685ecf2d7e40adabc54df8dce8c72c.vega-embed details summary {
+  #altair-viz-acf0430a2a844d699aced22a4dd52a4f.vega-embed details,
+  #altair-viz-acf0430a2a844d699aced22a4dd52a4f.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-3a685ecf2d7e40adabc54df8dce8c72c"></div>
+<div id="altair-viz-acf0430a2a844d699aced22a4dd52a4f"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-3a685ecf2d7e40adabc54df8dce8c72c") {
-      outputDiv = document.getElementById("altair-viz-3a685ecf2d7e40adabc54df8dce8c72c");
+    if (outputDiv.id !== "altair-viz-acf0430a2a844d699aced22a4dd52a4f") {
+      outputDiv = document.getElementById("altair-viz-acf0430a2a844d699aced22a4dd52a4f");
     }
 
     const paths = {
@@ -10466,23 +10485,23 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[14]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-8e7ea02904a84ab3b4268b3a44d2760f.vega-embed {
+  #altair-viz-6f6b59707af74310a76fb22b4285f4ba.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-8e7ea02904a84ab3b4268b3a44d2760f.vega-embed details,
-  #altair-viz-8e7ea02904a84ab3b4268b3a44d2760f.vega-embed details summary {
+  #altair-viz-6f6b59707af74310a76fb22b4285f4ba.vega-embed details,
+  #altair-viz-6f6b59707af74310a76fb22b4285f4ba.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-8e7ea02904a84ab3b4268b3a44d2760f"></div>
+<div id="altair-viz-6f6b59707af74310a76fb22b4285f4ba"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-8e7ea02904a84ab3b4268b3a44d2760f") {
-      outputDiv = document.getElementById("altair-viz-8e7ea02904a84ab3b4268b3a44d2760f");
+    if (outputDiv.id !== "altair-viz-6f6b59707af74310a76fb22b4285f4ba") {
+      outputDiv = document.getElementById("altair-viz-6f6b59707af74310a76fb22b4285f4ba");
     }
 
     const paths = {
@@ -10638,23 +10657,23 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[15]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-b979b8671d304a9ea377c4fbd9080efb.vega-embed {
+  #altair-viz-2ba8131645bc4e8d9cccbb961d471c41.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-b979b8671d304a9ea377c4fbd9080efb.vega-embed details,
-  #altair-viz-b979b8671d304a9ea377c4fbd9080efb.vega-embed details summary {
+  #altair-viz-2ba8131645bc4e8d9cccbb961d471c41.vega-embed details,
+  #altair-viz-2ba8131645bc4e8d9cccbb961d471c41.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-b979b8671d304a9ea377c4fbd9080efb"></div>
+<div id="altair-viz-2ba8131645bc4e8d9cccbb961d471c41"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-b979b8671d304a9ea377c4fbd9080efb") {
-      outputDiv = document.getElementById("altair-viz-b979b8671d304a9ea377c4fbd9080efb");
+    if (outputDiv.id !== "altair-viz-2ba8131645bc4e8d9cccbb961d471c41") {
+      outputDiv = document.getElementById("altair-viz-2ba8131645bc4e8d9cccbb961d471c41");
     }
 
     const paths = {
@@ -10852,23 +10871,23 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[16]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-fd237f3e82904f8086d6adddcb3f7074.vega-embed {
+  #altair-viz-bc6110e8b18d4f1c85e26356530f6909.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-fd237f3e82904f8086d6adddcb3f7074.vega-embed details,
-  #altair-viz-fd237f3e82904f8086d6adddcb3f7074.vega-embed details summary {
+  #altair-viz-bc6110e8b18d4f1c85e26356530f6909.vega-embed details,
+  #altair-viz-bc6110e8b18d4f1c85e26356530f6909.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-fd237f3e82904f8086d6adddcb3f7074"></div>
+<div id="altair-viz-bc6110e8b18d4f1c85e26356530f6909"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-fd237f3e82904f8086d6adddcb3f7074") {
-      outputDiv = document.getElementById("altair-viz-fd237f3e82904f8086d6adddcb3f7074");
+    if (outputDiv.id !== "altair-viz-bc6110e8b18d4f1c85e26356530f6909") {
+      outputDiv = document.getElementById("altair-viz-bc6110e8b18d4f1c85e26356530f6909");
     }
 
     const paths = {
@@ -11026,23 +11045,23 @@ monthly: (132, 5) | weekly: (560, 5) | yearly: (12, 4)
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[17]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-4fde9b428270463990f60ef21d925879.vega-embed {
+  #altair-viz-1853b4997a6d4fa595d8e0ccb0a2d457.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-4fde9b428270463990f60ef21d925879.vega-embed details,
-  #altair-viz-4fde9b428270463990f60ef21d925879.vega-embed details summary {
+  #altair-viz-1853b4997a6d4fa595d8e0ccb0a2d457.vega-embed details,
+  #altair-viz-1853b4997a6d4fa595d8e0ccb0a2d457.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-4fde9b428270463990f60ef21d925879"></div>
+<div id="altair-viz-1853b4997a6d4fa595d8e0ccb0a2d457"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-4fde9b428270463990f60ef21d925879") {
-      outputDiv = document.getElementById("altair-viz-4fde9b428270463990f60ef21d925879");
+    if (outputDiv.id !== "altair-viz-1853b4997a6d4fa595d8e0ccb0a2d457") {
+      outputDiv = document.getElementById("altair-viz-1853b4997a6d4fa595d8e0ccb0a2d457");
     }
 
     const paths = {
@@ -11202,23 +11221,23 @@ Vietnam                      -0.81                       -0.35
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-bca7f65b9de24e978568e0cf4799776f.vega-embed {
+  #altair-viz-a27c042c3d104d82bc266d1e64ccfde2.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-bca7f65b9de24e978568e0cf4799776f.vega-embed details,
-  #altair-viz-bca7f65b9de24e978568e0cf4799776f.vega-embed details summary {
+  #altair-viz-a27c042c3d104d82bc266d1e64ccfde2.vega-embed details,
+  #altair-viz-a27c042c3d104d82bc266d1e64ccfde2.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-bca7f65b9de24e978568e0cf4799776f"></div>
+<div id="altair-viz-a27c042c3d104d82bc266d1e64ccfde2"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-bca7f65b9de24e978568e0cf4799776f") {
-      outputDiv = document.getElementById("altair-viz-bca7f65b9de24e978568e0cf4799776f");
+    if (outputDiv.id !== "altair-viz-a27c042c3d104d82bc266d1e64ccfde2") {
+      outputDiv = document.getElementById("altair-viz-a27c042c3d104d82bc266d1e64ccfde2");
     }
 
     const paths = {
@@ -11379,23 +11398,23 @@ Vietnam        survey weeks =  13   Spearman correlation = 0.83
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[19]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-a5c9237dc59144d48c43718a5bf5509e.vega-embed {
+  #altair-viz-07af3726bad6497a896e3aef72c3d072.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-a5c9237dc59144d48c43718a5bf5509e.vega-embed details,
-  #altair-viz-a5c9237dc59144d48c43718a5bf5509e.vega-embed details summary {
+  #altair-viz-07af3726bad6497a896e3aef72c3d072.vega-embed details,
+  #altair-viz-07af3726bad6497a896e3aef72c3d072.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-a5c9237dc59144d48c43718a5bf5509e"></div>
+<div id="altair-viz-07af3726bad6497a896e3aef72c3d072"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-a5c9237dc59144d48c43718a5bf5509e") {
-      outputDiv = document.getElementById("altair-viz-a5c9237dc59144d48c43718a5bf5509e");
+    if (outputDiv.id !== "altair-viz-07af3726bad6497a896e3aef72c3d072") {
+      outputDiv = document.getElementById("altair-viz-07af3726bad6497a896e3aef72c3d072");
     }
 
     const paths = {
@@ -11576,23 +11595,23 @@ Vietnam        survey weeks =  13   Spearman correlation = 0.83
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[21]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-65d252c2335f4e88ac88a271392d8873.vega-embed {
+  #altair-viz-fe4fc0121f4c41ad80d98da4dac80bd0.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-65d252c2335f4e88ac88a271392d8873.vega-embed details,
-  #altair-viz-65d252c2335f4e88ac88a271392d8873.vega-embed details summary {
+  #altair-viz-fe4fc0121f4c41ad80d98da4dac80bd0.vega-embed details,
+  #altair-viz-fe4fc0121f4c41ad80d98da4dac80bd0.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-65d252c2335f4e88ac88a271392d8873"></div>
+<div id="altair-viz-fe4fc0121f4c41ad80d98da4dac80bd0"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-65d252c2335f4e88ac88a271392d8873") {
-      outputDiv = document.getElementById("altair-viz-65d252c2335f4e88ac88a271392d8873");
+    if (outputDiv.id !== "altair-viz-fe4fc0121f4c41ad80d98da4dac80bd0") {
+      outputDiv = document.getElementById("altair-viz-fe4fc0121f4c41ad80d98da4dac80bd0");
     }
 
     const paths = {
@@ -11735,23 +11754,23 @@ Vietnam        survey weeks =  13   Spearman correlation = 0.83
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[22]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-18bf1bf46c97470e811ee9b48174fefd.vega-embed {
+  #altair-viz-6f40e15954274712ace6cb71d08623ac.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-18bf1bf46c97470e811ee9b48174fefd.vega-embed details,
-  #altair-viz-18bf1bf46c97470e811ee9b48174fefd.vega-embed details summary {
+  #altair-viz-6f40e15954274712ace6cb71d08623ac.vega-embed details,
+  #altair-viz-6f40e15954274712ace6cb71d08623ac.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-18bf1bf46c97470e811ee9b48174fefd"></div>
+<div id="altair-viz-6f40e15954274712ace6cb71d08623ac"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-18bf1bf46c97470e811ee9b48174fefd") {
-      outputDiv = document.getElementById("altair-viz-18bf1bf46c97470e811ee9b48174fefd");
+    if (outputDiv.id !== "altair-viz-6f40e15954274712ace6cb71d08623ac") {
+      outputDiv = document.getElementById("altair-viz-6f40e15954274712ace6cb71d08623ac");
     }
 
     const paths = {
@@ -11911,23 +11930,23 @@ Vietnam        survey weeks =  13   Spearman correlation = 0.83
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[23]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-025b7be842d247358ff18735a7c52081.vega-embed {
+  #altair-viz-982334b940d44840ab933b563fc487c6.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-025b7be842d247358ff18735a7c52081.vega-embed details,
-  #altair-viz-025b7be842d247358ff18735a7c52081.vega-embed details summary {
+  #altair-viz-982334b940d44840ab933b563fc487c6.vega-embed details,
+  #altair-viz-982334b940d44840ab933b563fc487c6.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-025b7be842d247358ff18735a7c52081"></div>
+<div id="altair-viz-982334b940d44840ab933b563fc487c6"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-025b7be842d247358ff18735a7c52081") {
-      outputDiv = document.getElementById("altair-viz-025b7be842d247358ff18735a7c52081");
+    if (outputDiv.id !== "altair-viz-982334b940d44840ab933b563fc487c6") {
+      outputDiv = document.getElementById("altair-viz-982334b940d44840ab933b563fc487c6");
     }
 
     const paths = {
@@ -12055,23 +12074,23 @@ Vietnam        survey weeks =  13   Spearman correlation = 0.83
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[24]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-014e6d98124a4574851957fbab4be2ea.vega-embed {
+  #altair-viz-ae9e8fe050ba4952b7aa5beff3c0d45c.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-014e6d98124a4574851957fbab4be2ea.vega-embed details,
-  #altair-viz-014e6d98124a4574851957fbab4be2ea.vega-embed details summary {
+  #altair-viz-ae9e8fe050ba4952b7aa5beff3c0d45c.vega-embed details,
+  #altair-viz-ae9e8fe050ba4952b7aa5beff3c0d45c.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-014e6d98124a4574851957fbab4be2ea"></div>
+<div id="altair-viz-ae9e8fe050ba4952b7aa5beff3c0d45c"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-014e6d98124a4574851957fbab4be2ea") {
-      outputDiv = document.getElementById("altair-viz-014e6d98124a4574851957fbab4be2ea");
+    if (outputDiv.id !== "altair-viz-ae9e8fe050ba4952b7aa5beff3c0d45c") {
+      outputDiv = document.getElementById("altair-viz-ae9e8fe050ba4952b7aa5beff3c0d45c");
     }
 
     const paths = {
@@ -12194,23 +12213,23 @@ Vietnam        survey weeks =  13   Spearman correlation = 0.83
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[25]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <style>
-  #altair-viz-5083136d6dde4df5bf1ac3966db89762.vega-embed {
+  #altair-viz-574a851e99c84465b7fb07e33b0f00c4.vega-embed {
     width: 100%;
     display: flex;
   }
 
-  #altair-viz-5083136d6dde4df5bf1ac3966db89762.vega-embed details,
-  #altair-viz-5083136d6dde4df5bf1ac3966db89762.vega-embed details summary {
+  #altair-viz-574a851e99c84465b7fb07e33b0f00c4.vega-embed details,
+  #altair-viz-574a851e99c84465b7fb07e33b0f00c4.vega-embed details summary {
     position: relative;
   }
 </style>
-<div id="altair-viz-5083136d6dde4df5bf1ac3966db89762"></div>
+<div id="altair-viz-574a851e99c84465b7fb07e33b0f00c4"></div>
 <script type="text/javascript">
   var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
   (function(spec, embedOpt){
     let outputDiv = document.currentScript.previousElementSibling;
-    if (outputDiv.id !== "altair-viz-5083136d6dde4df5bf1ac3966db89762") {
-      outputDiv = document.getElementById("altair-viz-5083136d6dde4df5bf1ac3966db89762");
+    if (outputDiv.id !== "altair-viz-574a851e99c84465b7fb07e33b0f00c4") {
+      outputDiv = document.getElementById("altair-viz-574a851e99c84465b7fb07e33b0f00c4");
     }
 
     const paths = {
